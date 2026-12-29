@@ -26,5 +26,3 @@ Interested in web development, databases and technology.
 - **RH Hub Universo** — HR project.
 
 ---
-
-*Always learning. Always building.*
