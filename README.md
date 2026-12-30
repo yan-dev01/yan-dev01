@@ -1,10 +1,12 @@
-<img align="right" src="https://raw.githubusercontent.com/yan-dev01/yan-dev01/main/rua%20chuvosa.gif" width="230" alt="Anime scenery">
+<img align="right" src="https://raw.githubusercontent.com/yan-dev01/yan-dev01/main/rua%20chuvosa.gif" width="200" alt="Anime scenery">
 
 # Adryan Freitas
 
 Software Developer · Systems Analysis and Development Graduate
 
 Based in São Paulo, Brazil.
+
+[Personal Portfolio](https://yan-dev01.github.io)
 
 ## About me
 
