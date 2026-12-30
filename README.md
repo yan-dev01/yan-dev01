@@ -1,6 +1,6 @@
 ![Header](https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=90&text=%E3%80%8C%20yan.dev%20%E3%80%8D&fontColor=B0B0B0&fontSize=35&animation=fadeIn)
 
-# Adryan
+# Adryan Freitas
 
 ![Typing SVG](https://readme-typing-svg.demolab.com/?font=Space+Mono&size=16&duration=3000&pause=1000&color=B0B0B0&width=480&height=35&lines=Software+Developer;Web+Development;Systems+Analysis+and+Development+Graduate)
 
@@ -31,5 +31,9 @@ Interested in web development, databases and technology.
 
 - **Adega Kel&Ci** — Commercial web application.
 - **RH Hub Universo** — HR project.
+
+## Contact
+
+- Discord: `mylastpromisefy`
 
 ---
