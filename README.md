@@ -1,4 +1,4 @@
-# Adryan Freitas — yan
+# Adryan Freitas
 
 Software Developer · Systems Analysis and Development Graduate
 
