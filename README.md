@@ -2,7 +2,7 @@
 
 # Adryan Freitas
 
-Software Developer · Systems Analysis and Development Graduate
+![Typing SVG](https://readme-typing-svg.demolab.com/?font=Space+Mono&size=16&duration=3000&pause=1000&color=B0B0B0&width=480&height=35&lines=Software+Developer;Web+Development;Systems+Analysis+and+Development+Graduate)
 
 Based in São Paulo, Brazil.
 
