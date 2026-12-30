@@ -27,6 +27,8 @@ Interested in web development, databases and technology.
 ![MySQL](https://img.shields.io/badge/MySQL-181818?style=for-the-badge&logo=mysql&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white)
 
+![Animated developer icons](./dev-icons.svg)
+
 ## Projects
 
 - **Adega Kel&Ci** — Commercial web application.
