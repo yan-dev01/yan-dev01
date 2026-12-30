@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="160" height="40" viewBox="0 0 160 40">
+
+  <g fill="none" stroke="#b0b0b0"
+     stroke-width="2" stroke-linecap="round">
+
+    <g>
+      <path d="M20 13 L10 20 L20 27
+               M32 13 L42 20 L32 27
+               M29 8 L23 32"/>
+      <animate attributeName="opacity"
+               values="0.4;1;0.4"
+               dur="3s"
+               repeatCount="indefinite"/>
+    </g>
+
+    <g>
+      <rect x="60" y="8" width="35"
+            height="24" rx="3"/>
+      <path d="M66 15 L72 20 L66 25
+               M77 25 H88"/>
+      <animate attributeName="opacity"
+               values="0.4;1;0.4"
+               dur="3s" begin="0.5s"
+               repeatCount="indefinite"/>
+    </g>
+
+    <g>
+      <ellipse cx="132" cy="10" rx="15" ry="5"/>
+      <path d="M117 10 V28
+               C117 35 147 35 147 28 V10
+               M117 19 C117 26 147 26 147 19"/>
+      <animate attributeName="opacity"
+               values="0.4;1;0.4"
+               dur="3s" begin="1s"
+               repeatCount="indefinite"/>
+    </g>
+
+  </g>
+</svg>
