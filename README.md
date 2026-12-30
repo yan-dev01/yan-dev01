@@ -13,12 +13,13 @@ Interested in web development, databases and technology.
 
 ## Technologies
 
-![HTML](https://img.shields.io/badge/HTML-181818?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-181818?style=for-the-badge&logo=css&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-181818?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-181818?style=for-the-badge&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-181818?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-181818?style=for-the-badge&logo=openjdk&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-181818?style=for-the-badge&logo=mysql&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white)
 
 ## Projects
 
